@@ -1,0 +1,41 @@
+# Environnements Python locaux
+.venv/
+venv/
+env/
+
+# Cache Python et outils de développement
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Artefacts de construction
+build/
+dist/
+*.egg-info/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.swp
+*~
+
+# Configuration locale des éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sauvegardes locales (conservées sur disque)
+/backups/

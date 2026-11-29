@@ -1,0 +1,17 @@
+[project]
+name = "nvda-quant-dashboard"
+version = "0.1.0"
+description = "Dashboard Streamlit d'analyse des performances boursières de NVIDIA"
+authors = [{name = "Manda Surel", email = "125080872+Manda404@users.noreply.github.com"}]
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "streamlit>=1.40,<2.0",
+    "yfinance (==1.6.0)",
+    "pandas>=2.2,<3.0",
+    "numpy>=2.0,<3.0",
+    "plotly>=6.0,<7.0",
+]
+
+[tool.poetry]
+package-mode = false
